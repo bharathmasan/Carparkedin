@@ -1,0 +1,8 @@
+{
+  "name": "Carparkedin",
+  "description": "Find and rent verified monthly car parking spaces across Chennai, Tamil Nadu, or earn passive income by listing your unused residential or commercial parking bay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
